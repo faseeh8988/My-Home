@@ -1,0 +1,16 @@
+OUR HOME — BUILD APK WITHOUT INSTALLING SOFTWARE ON YOUR LAPTOP
+
+1. Download Our-Home-Android-Builder-v0.2.zip and extract it using Windows' built-in Extract All.
+2. Sign in at https://github.com/ and open https://github.com/new
+3. Create a PUBLIC repository named our-home-android. Do not initialize it with a README.
+4. In the new repository choose Add file > Upload files.
+5. Upload everything inside the extracted our-home-android folder, including the hidden .github/workflows/build-apk.yml file. If .github is hidden, File Explorer > View > Show > Hidden items.
+6. Commit to the main branch. GitHub Actions should start automatically.
+7. Open the Actions tab > Build Our Home APK > latest run. Wait for Success.
+8. In Artifacts, download Our-Home-Android-APK and extract that ZIP. The file inside is app-debug.apk.
+9. Transfer app-debug.apk to your Android phone, open it from Downloads/Files, allow installation from that source if Android asks, then tap Install.
+10. Repeat on other family phones if you want to test the app shell.
+
+IMPORTANT: v0.2 stores each phone's records locally. Different phones do NOT share the same ledger. Local family profile names are not real logins. Shared accounts, cloud sync, remote notifications, and receipt OCR are still pending.
+
+The APK targets Android 10 or newer. It is a debug APK for personal installation, not a Play Store build. Export a JSON backup before uninstalling or replacing it.
